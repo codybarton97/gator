@@ -11,7 +11,7 @@ import (
 	"strconv"
 
 	"github.com/google/uuid"
-	"gator/internal/database"
+	"github.com/codybarton97/gator/internal/database"
 	
 )
 

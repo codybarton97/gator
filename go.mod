@@ -1,5 +1,4 @@
-module gator
-
+module github.com/codybarton97/gator
 go 1.27.3
 
 require (

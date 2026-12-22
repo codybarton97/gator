@@ -3,11 +3,11 @@ package main
 import (
 	"fmt"
 	"log"
-	"gator/internal/config"
+	"github.com/codybarton97/gator/internal/config"
 	"os"
 	_ "github.com/lib/pq"
 	"database/sql"
-	"gator/internal/database"
+	"github.com/codybarton97/gator/internal/database"
 )
 
 type state struct {

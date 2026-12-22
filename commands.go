@@ -2,7 +2,7 @@ package main
 import(
 	"fmt"
 	"context"
-	"gator/internal/database"
+	"github.com/codybarton97/gator/internal/database"
 )
 
 type command struct {
